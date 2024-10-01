@@ -18,6 +18,7 @@
 | `api_token` | `string` | **Required**. Ключ вашого бота. |None|
 | `refusal_disconnect` | `booltrue` | Захист від аварійних ситуацій з сервером. | False |
 | `in_old` | `booltrue` | Після перезапуску відновлює роботу з містя зупинки. | True |
+| `ram_control`| `booltrue` | Для цікавих, інформація про пам'ять  | False |
 
 ### Методи "bot"
 
