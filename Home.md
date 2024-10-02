@@ -18,7 +18,9 @@
 | `api_token` | `string` | **Required**. Ключ вашого бота. |None|
 | `refusal_disconnect` | `booltrue` | Захист від аварійних ситуацій з сервером. | False |
 | `in_old` | `booltrue` | Після перезапуску відновлює роботу з містя зупинки. | True |
-| `ram_control`| `booltrue` | Для цікавих, інформація про пам'ять  | False |
+| `ram_control`| `booltrue` | Для цікавих, інформація про пам'ять. | False |
+| `logic_on` | `booltrue` | Увімкнення логічних функцій. | False |
+| `pro_logaut` | `booltrue` | Повідомляє про кожне повідомлення. | False |
 
 ### Методи "bot"
 
@@ -32,6 +34,7 @@
 | `user_set_permissions()` | Видача користувачских прав.  | chat_id, user_id,can_send_messages=True, can_send_media_messages=True, can_send_polls=True, can_change_info=True, can_invite_users=True, can_pin_messages=True, can_manage_chat=False, can_delete_messages=False, can_manage_video_chats=False, can_restrict_members=False, can_promote_members=False, until_time=None |
 | `unban_user()` | Розблокування користувача у чаті. | chat_id, user_id |
 | `ban_user()` | Блокування користувача у чаті.| chat_id, user_id, until_time=None |
+| `get_me()` | Дає інформацію про бота. |...|
 
 ### Декоратори
 
@@ -43,6 +46,7 @@
 | `command_with_params` | Ті самі команди але параметрами іноді системними. | commands[List], params[List], caps_ignore=True |
 | `message_`<Type> | Приймає <Type>: text, photo, video, document, audio, voice, contact, location, dice, sticker, venue, poll, game, web_app_data, unknown| None |
 | `message_callback_query` | Ловить натискання на інлайн клавіатуру. |callback_data[List]
+| `message_auto_delete_timer_changed` | Ловить повідомлення про авто видалення повідомлень. | ... |
 
 ### until_time:
   Ми конвертуємо в Unix, а для вас це тільки: 
