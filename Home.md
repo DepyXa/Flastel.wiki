@@ -27,7 +27,7 @@
 | Metod | Description | Parameters |
 | :- | :- | :- |
 | `run_polling()` | **Required**. Запускає бота.  | None |
-| `send_message()` | Відправляє повідомлення.| chat_id, text, parse_mode=None, callback={}, reply_keyboard={} |
+| `send_message()` | Відправляє повідомлення.| chat_id, text, reply_to_message_id=None, parse_mode=None, callback={}, reply_keyboard={} |
 | `send_pay()`| Відправляє чек на оплату. |  user_id, title, description, payload, currency, prices, in_support=True, provider_token=None, photo_url=None, photo_size=None, photo_width=None, photo_height=None|
 | `admin_set_permissions()` | Видає права адміністатора у чатах. | chat_id,user_id,can_manage_chat=True,can_delete_messages=True,can_manage_video_chats=True,can_restrict_members=True,can_promote_members=True, can_change_info=True,can_invite_users=True, can_pin_messages=True,until_time=None)
 | `apply_temporary_restrictions()` | Знімає права відправки повідомлень та інші. | chat_id, user_id,  can_send_messages=False, can_send_media_messages=False, until_time=None |
@@ -47,6 +47,7 @@
 | `message_`<Type> | Приймає <Type>: text, photo, video, document, audio, voice, contact, location, dice, sticker, venue, poll, game, web_app_data, unknown| None |
 | `message_callback_query` | Ловить натискання на інлайн клавіатуру. |callback_data[List]
 | `message_auto_delete_timer_changed` | Ловить повідомлення про авто видалення повідомлень. | ... |
+| `universal_handler` | | <types>: reply, forward, user_joined, user_left |
 
 ### until_time:
   Ми конвертуємо в Unix, а для вас це тільки: 
